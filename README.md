@@ -1,75 +1,81 @@
 # ♻️ RecycleBot
 
-**RecycleBot** é um jogo educativo desenvolvido em Python utilizando a biblioteca Pygame. O projeto tem como objetivo ensinar conceitos de reciclagem de maneira interativa, por meio de um robô responsável por coletar e separar resíduos.
+Um jogo educativo desenvolvido em **Python** com **Pygame**, no qual o jogador controla um robô que coleta resíduos e os leva até a lixeira correspondente.
 
-<sub>🚧 Projeto em desenvolvimento — esta é minha primeira experiência desenvolvendo um jogo com Pygame.</sub>
+> 🚧 **Projeto em desenvolvimento.** Este é um projeto de aprendizado e uma das minhas primeiras experiências criando um jogo com Pygame.
 
-## 🎮 Sobre o projeto
+## 🎮 Funcionalidades
 
-O jogador controla um robô que percorre um mapa coletando diferentes tipos de resíduos e levando cada item até sua lixeira correspondente.
-
-O projeto está sendo desenvolvido como parte da minha jornada de aprendizado em programação e Ciência da Computação.
-
-## ✨ Funcionalidades implementadas
-
-- Movimentação do robô utilizando as setas do teclado.
+- Movimentação do robô pelas setas do teclado.
 - Movimentação contínua ao manter uma tecla pressionada.
-- Coleta de resíduos espalhados aleatoriamente pelo mapa.
-- Separação de seis categorias de resíduos:
-  - Papel
-  - Plástico
-  - Metal
-  - Orgânico
-  - Vidro
-  - Baterias
-- Sistema de pontuação por descarte correto.
-- Verificação de lixeiras corretas e incorretas.
-- Interface visual com imagens personalizadas.
+- Geração aleatória de resíduos pelo mapa.
+- Coleta e transporte de resíduos na mochila.
+- Separação em seis categorias: papel, plástico, metal, orgânico, vidro e baterias.
+- Verificação do descarte na lixeira correta.
+- Pontuação de 10 pontos por descarte correto.
+- Cenário e elementos gráficos personalizados.
 
-## 🛠️ Tecnologias utilizadas
+## 🛠️ Tecnologias
 
 - Python
 - Pygame
 
 ## 🚀 Como executar
 
-1. Instale o Python.
-2. Baixe ou clone este repositório.
-3. Abra o terminal na pasta do projeto.
+1. Instale o [Python](https://www.python.org/downloads/).
+2. Clone este repositório:
+   ```bash
+   git clone https://github.com/Enzocmariano/RecycleBot.git
+   ```
+3. Entre na pasta do projeto:
+   ```bash
+   cd RecycleBot
+   ```
 4. Instale a dependência:
+   ```bash
+   pip install -r requirements.txt
+   ```
+5. Inicie o jogo:
+   ```bash
+   python inicicial.py
+   ```
 
-```bash
-pip install -r requirements.txt
-```
+**Atenção:** a inicialização da janela utiliza `ctypes.windll`, recurso específico do Windows. Portanto, a versão atual foi preparada para execução no Windows.
 
-5. Execute o jogo:
+## 🎯 Controles
 
-```bash
-python inicicial.py
-```
-
-**Observação:** atualmente, a inicialização da janela utiliza recursos específicos do Windows.
+| Tecla | Ação |
+|---|---|
+| ← ↑ → ↓ | Movimentar o robô |
+| Manter uma seta pressionada | Continuar se movimentando |
 
 ## 📁 Estrutura do projeto
 
 ```text
 RecycleBot/
 ├── imagens/
+│   ├── robo.png
+│   ├── mapa.png
+│   ├── lixeira_*.png
+│   └── lixo_*.png
 ├── inicicial.py
 ├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
 
-## 🎯 Objetivos futuros
+- **imagens/**: imagens utilizadas pelo jogo.
+- **inicicial.py**: código principal.
+- **requirements.txt**: dependências do projeto.
+- **.gitignore**: arquivos e pastas que não devem ser enviados ao Git.
+
+## 🧭 Próximos passos
 
 - Aprimorar a interface e a experiência do jogador.
 - Adicionar novas mecânicas e desafios.
 - Implementar comandos de programação para controlar o robô.
 - Expandir o conteúdo educativo sobre reciclagem.
 
-## 👨‍💻 Desenvolvimento
+---
 
-Este é meu primeiro projeto utilizando Pygame, desenvolvido com o propósito de aprender, praticar e evoluir minhas habilidades em Python.
-
-O RecycleBot continua em desenvolvimento e novas funcionalidades serão adicionadas ao longo do projeto.
+Desenvolvido como projeto de estudo em Python. ♻️
